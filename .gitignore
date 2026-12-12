@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+solana.zip
+*.zip
+sol_position_state.json
+Data/sol_position_state.json
+Data/sol_trade_log.csv
